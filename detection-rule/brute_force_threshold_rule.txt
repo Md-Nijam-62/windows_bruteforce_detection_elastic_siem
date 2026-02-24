@@ -1,0 +1,7 @@
+Rule Type: Threshold Rule
+Index: winlogbeat-*
+Query: event.code: 4625
+Threshold: >= 5 events
+Time Window: 5 minutes
+Group By: user.name
+Purpose: Detect brute-force login attempts
