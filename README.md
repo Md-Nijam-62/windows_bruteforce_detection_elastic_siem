@@ -32,9 +32,10 @@ Threshold rule configured in Elastic Security:
 
 ## Alert Evidence
 
-![Logs](screenshots/02-discover-4625-logs.png)
 
-![Alert](screenshots/11_Custom_Rule_4625_Alert.png)
+![Logs](screenshots/04_multiple_failed_4625.png)
+
+![Alert](screenshots/03_alert_generated.png)
 
 
 
